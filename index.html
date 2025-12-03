@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSecure Academy - Accueil</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: url('img.gif');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff;
+            min-height: 100vh;
+        }
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            color: #fff;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #00d1ff;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            padding: 8px 15px;
+            border: 1px solid #00d1ff;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            background: #00d1ff;
+            color: #000;
+        }
+        .content {
+            text-align: center;
+            padding: 60px 40px;
+            background: rgba(0, 0, 0, 0.7);
+            margin: 80px auto;
+            max-width: 900px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+        }
+        h1 {
+            font-size: 42px;
+            color: #00d1ff;
+            margin-bottom: 30px;
+            text-shadow: 0 2px 10px rgba(0, 209, 255, 0.3);
+        }
+        p {
+            font-size: 18px;
+            color: #e6eef6;
+            line-height: 1.8;
+            text-align: left;
+        }
+        .cta-buttons {
+            margin-top: 30px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 12px 25px;
+            background: #00d1ff;
+            color: #000;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: 0.3s;
+            border: 2px solid #00d1ff;
+        }
+        .btn:hover {
+            background: transparent;
+            color: #00d1ff;
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: transparent;
+            color: #00d1ff;
+            border: 2px solid #00d1ff;
+        }
+        .btn-secondary:hover {
+            background: #00d1ff;
+            color: #000;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                margin: 40px 20px;
+                padding: 40px 20px;
+            }
+            h1 {
+                font-size: 32px;
+            }
+            nav {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+            nav a {
+                margin-left: 0;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">CyberSecure Academy</div>
+        <nav>
+            <a href="login.php">Login</a>
+            <a href="register.php">Register</a>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h1>Votre Portail vers le Monde de la Cybersécurité</h1>
+        <p>
+            CyberSecure Academy est une plateforme d'apprentissage en ligne dédiée à aider les étudiants, 
+            débutants et professionnels à développer des compétences solides en cybersécurité.<br><br>
+            
+            Notre mission est de fournir une formation de haute qualité, pratique et accessible qui vous prépare 
+            à détecter, analyser et défendre contre les cybermenaces modernes.<br><br>
+            
+            Grâce à des leçons interactives, des simulations du monde réel et des tutoriels guidés par des experts, 
+            vous apprendrez des sujets essentiels tels que le Ethical Hacking, la Sécurité Réseau, 
+            la Criminalistique Numérique, l'Analyse de Malwares, les Tests de Pénétration, et bien plus encore.<br><br>
+            
+            CyberSecure Academy vous donne les connaissances et les outils pour construire une carrière réussie 
+            dans le domaine de la sécurité.
+        </p>
+        
+        <div class="cta-buttons">
+            <a href="register.php" class="btn btn-secondary">Commencer Maintenant</a>
+        </div>
+    </div>
+</body>
+</html>
